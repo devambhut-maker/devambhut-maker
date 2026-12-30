@@ -1,4 +1,4 @@
-![Uploading benar for git hub.png…]()
+
 # 👋 Hi, I'm Devam Bhut
 
 ### AI & ML Student | Aspiring Data Scientist | Python Developer
