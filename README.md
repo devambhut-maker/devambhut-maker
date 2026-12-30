@@ -6,10 +6,13 @@
 &#x20; \<img src="banner.png" width="100%" alt="Devam Bhut GitHub Banner"/>
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Aspiring+Data+Scientist;Python+Developer](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00C8FF\&center=true\&vCenter=true\&width=650\&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Aspiring+Data+Scientist;Python+Developer)"/>
-\</p>
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Devam Bhut AIML Data Science Banner"/>
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Aspiring+Data+Scientist;Python+Developer"/>
+</p>
 Welcome to my GitHub Profile!
 
 I'm Devam Bhut, an Artificial Intelligence and Machine Learning student with a strong interest in Data Science, Python Programming, and Data Analytics.
