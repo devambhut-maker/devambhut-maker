@@ -3,9 +3,9 @@
 
 ### AI & ML Student | Aspiring Data Scientist | Python Developer
 
-\<p align="center">
-&#x20; \<img src="banner.png" width="100%" alt="Devam Bhut GitHub Banner"/>
-\</p>
+<p align="center">
+&#x20; \<img src="banner.png" width="100%" />
+</p>
 
 <p align="center">
   <img src="./banner.png" width="100%" alt="Devam Bhut AIML Data Science Banner"/>
